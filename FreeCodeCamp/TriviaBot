@@ -1,0 +1,27 @@
+console.log("Hello! I'm your coding fun fact guide!");
+let botName;
+botName = "Alex";
+
+let botLocation = "the universe";
+
+const botLocationSentence = "My name is "+botName+" and I live on " + botLocation + "."
+console.log(botLocationSentence);
+
+
+const favoriteLanguage = "Python";
+
+const favoriteLanguageSentence = "My favorite programming language is "+favoriteLanguage+
+"."
+console.log(favoriteLanguageSentence);
+
+
+let codingFact = favoriteLanguage + "Reverse sequences with slicing: text[::-1] reverses a string or list in a single step."
+console.log(codingFact)
+
+codingFact = favoriteLanguage + "Chain comparisons cleanly: 1 < x < 10 checks a range without needing and."
+console.log(codingFact)
+
+codingFact = favoriteLanguage + "Fallback defaults with or: name = user_input or Guest picks the first truthy value."
+console.log(codingFact)
+
+console.log("It was fun sharing these facts with you. Goodbye! - "+botName+" from "+botLocation+".");
